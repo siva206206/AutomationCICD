@@ -1,0 +1,13 @@
+[
+  {
+    "userEmail": "asma@example.com",
+    "userPassword": "Test@12345",
+    "userProduct":"ZARA COAT 3"
+  },
+  {
+    "userEmail": "asma1@example.com",
+    "userPassword": "Test@12345",
+    "userProduct":"IPHONE 13 PRO"
+  }
+
+]
